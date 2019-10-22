@@ -1,0 +1,32 @@
+All the SQL all the time:
+
+- SQL = Structured Query Language
+- A relational database represents a collection of related (two-dimensional) tables
+- An SQL query lets you interact with an existing database
+- To retrieve data from a SQL database write SELECT statements (aka queries)
+- A query is just a statement which declares what data we are looking for, where to find it, and how to transform it (optional)
+- If you want to retrieve all the columns of data from a table, you can use the asterisk (*)
+- In order to filter certain results from being returned, use a WHERE clause in the query
+- Complex clauses can be constructed by joining numerous AND or OR logical keywords
+- =, !=, < <=, >, >=	(Standard numerical operators)
+- BETWEEN … AND …	(Number is within range of two values (inclusive))
+- NOT BETWEEN … AND …	(Number is not within range of two values (inclusive))
+- IN (…)	        (Number exists in a list)
+- NOT IN (…)	        (Number does not exist in a list)
+- SQL supports a number of useful operators to do things like case-insensitive string comparison and wildcard pattern matching
+- =	        (Case sensitive exact string comparison (notice the single equals))
+- != or <>	(Case sensitive exact string inequality comparison)
+- LIKE	        (Case insensitive exact string comparison)
+- NOT LIKE	(Case insensitive exact string inequality comparison)
+- %	        (Used anywhere in a string to match a sequence of zero or more characters (only with LIKE or NOT LIKE))
+- _	        (Used anywhere in a string to match a single character (only with LIKE or NOT LIKE))
+- IN (…)	(String exists in a list)
+- NOT IN (…)	(String does not exist in a list)
+- All strings must be quoted so that the query parser can distinguish words in the string from SQL keywords.
+- The DISTINCT keyword will blindly remove duplicate rows
+- When an ORDER BY clause is specified, each row is sorted alpha-numerically based on the specified column's value
+- LIMIT will reduce the number of rows to return
+- OFFSET will specify where to begin counting the number rows from
+- the database schema is what describes the structure of each table, and the datatypes that each column of the table can contain
+- When inserting data into a database, use an INSERT statement
+- To update existing data, use an UPDATE statement
